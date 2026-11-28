@@ -118,7 +118,7 @@ export default function AppLayout() {
 
   return <div className="app-shell">
     <aside className="side-nav">
-      <NavLink to="/" className="wordmark" aria-label="heypost, ke kasir">hey<span>post</span><b>.</b></NavLink>
+      <NavLink to="/" className="wordmark" aria-label="HeyPost, ke kasir"><img className="wordmark-logo" src="/brand/icon-512.png" alt="HeyPost" /></NavLink>
       <div className="store-switch"><Store size={18} /><div><strong>{store.name}</strong>{outletControl}</div></div>
       <nav className="desktop-menu" aria-label="Navigasi utama">
         <p>RUANG KERJA</p>
@@ -127,7 +127,7 @@ export default function AppLayout() {
       <div className="sidebar-foot"><UserRound size={18} /><div><strong>{principal.name}</strong><span>{principal.role === "owner" ? "Owner" : principal.role === "manager" ? "Manager" : "Kasir"}</span></div><button className="icon-button" onClick={() => logout.mutate()} disabled={logout.isPending} aria-label="Keluar dari akun"><LogOut size={17} /></button></div>
     </aside>
     <header className={`mobile-workspace-bar ${isMobileSearchOpen ? "search-open" : ""} ${isAdminPage ? "admin-workspace-bar" : ""}`}>
-      {isProductPage ? <div className="mobile-admin-brand product-mobile-brand"><button className="icon-button mobile-back-trigger" type="button" onClick={() => navigate(-1)} aria-label="Kembali"><ArrowLeft size={20} /></button><strong className="mobile-menu-title">Menu</strong></div> : isAdminPage ? <div className="mobile-admin-brand"><button className="icon-button mobile-back-trigger" type="button" onClick={() => navigate(-1)} aria-label="Kembali"><ArrowLeft size={20} /></button><NavLink to="/" className="mobile-wordmark" aria-label="heypost, ke kasir">hey<span>post</span><b>.</b></NavLink></div> : <NavLink to="/" className="mobile-wordmark" aria-label="heypost, ke kasir">hey<span>post</span><b>.</b></NavLink>}
+      {isProductPage ? <div className="mobile-admin-brand product-mobile-brand"><button className="icon-button mobile-back-trigger" type="button" onClick={() => navigate(-1)} aria-label="Kembali"><ArrowLeft size={20} /></button><strong className="mobile-menu-title">Menu</strong></div> : isAdminPage ? <div className="mobile-admin-brand"><button className="icon-button mobile-back-trigger" type="button" onClick={() => navigate(-1)} aria-label="Kembali"><ArrowLeft size={20} /></button><NavLink to="/" className="mobile-wordmark" aria-label="HeyPost, ke kasir"><img className="brand-logo" src="/brand/icon-512.png" alt="HeyPost" /></NavLink></div> : <NavLink to="/" className="mobile-wordmark" aria-label="HeyPost, ke kasir"><img className="brand-logo" src="/brand/icon-512.png" alt="HeyPost" /></NavLink>}
       <div className="mobile-header-actions">
         <div className={`mobile-header-search ${isMobileSearchOpen ? "is-open" : ""}`} ref={mobileSearchRef}>
           {isMobileSearchOpen ? <div className="mobile-search-field"><Search size={18} aria-hidden="true" /><input ref={mobileSearchInputRef} type="search" value={mobileSearchQuery} onChange={(event) => setMobileSearchQuery(event.target.value)} placeholder={searchPlaceholder} aria-label={searchPlaceholder} /></div> : <button className="icon-button mobile-search-trigger" type="button" onClick={() => { setIsMobileSearchOpen(true); }} aria-label="Buka pencarian" aria-expanded={false}><Search size={19} /></button>}

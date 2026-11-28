@@ -1,12 +1,12 @@
 .access-page {
-  --access-green: #16785b;
-  --access-green-hover: #105f48;
-  --access-green-bright: #219b72;
-  --access-ink: #153d2f;
-  --access-muted: #63756c;
-  --access-line: #dce8e1;
-  --access-mint: #edf6f0;
-  --access-ground: #f3faf6;
+  --access-green: #D99D00;
+  --access-green-hover: #B88300;
+  --access-green-bright: #D99D00;
+  --access-ink: #111713;
+  --access-muted: #68736C;
+  --access-line: #E5E9E6;
+  --access-mint: #FFF5D6;
+  --access-ground: #F7F8F7;
   position: relative;
   min-height: 100dvh;
   display: grid;
@@ -32,7 +32,7 @@
   padding: 9px 15px;
   border: 1px solid color-mix(in srgb, var(--access-green) 7%, transparent);
   border-radius: 999px;
-  background: #f8fcfa;
+  background: #FFFFFF;
   color: var(--access-green);
   font-size: 13px;
   font-weight: 650;
@@ -53,7 +53,7 @@
   position: absolute;
   z-index: -1;
   pointer-events: none;
-  background: #e6f3eb;
+  background: #FFF5D6;
 }
 .access-hero::before {
   width: 440px;
@@ -85,6 +85,7 @@
   letter-spacing: -.045em;
   line-height: 1;
 }
+.access-brand img { width: 112px; height: 112px; object-fit: contain; border-radius: 16px; }
 .access-brand svg {
   width: 51px;
   height: 51px;
@@ -96,6 +97,7 @@
   stroke-linejoin: round;
 }
 .access-brand-compact { gap: 9px; font-size: 28px; }
+.access-brand-compact img { width: 64px; height: 64px; border-radius: 10px; }
 .access-brand-compact svg { width: 42px; height: 42px; }
 .access-hero-copy { position: relative; z-index: 2; margin-top: clamp(52px, 8vh, 92px); }
 .access-hero-copy h1 {
@@ -223,7 +225,7 @@
   line-height: 1.3;
   transition: background-color 160ms ease-out, border-color 160ms ease-out, color 160ms ease-out, transform 120ms ease-out;
 }
-.access-primary { width: 100%; min-height: 54px; justify-content: space-between; padding-inline: 21px; background: var(--access-green); color: #fff; }
+.access-primary { width: 100%; min-height: 54px; justify-content: space-between; padding-inline: 21px; background: #F5B900; color: #111713; }
 .access-primary > span { flex: 1; }
 .access-primary:hover:not(:disabled) { background: var(--access-green-hover); }
 .access-form-divider { display: flex; align-items: center; gap: 12px; color: #87958d; font-size: 11px; }
@@ -247,7 +249,7 @@
   font-weight: 720;
 }
 .access-switch button:hover { text-decoration: underline; text-underline-offset: 3px; }
-.access-scan { width: 100%; justify-content: flex-start; background: var(--access-green); color: #fff; }
+.access-scan { width: 100%; justify-content: flex-start; background: #F5B900; color: #111713; }
 .access-scan > svg:last-child { margin-left: auto; }
 .access-scan:hover:not(:disabled) { background: var(--access-green-hover); }
 .access-back {
@@ -307,7 +309,8 @@
   .access-trust svg { width: 17px; height: 17px; }
   .access-hero { padding: 25px 22px 0; }
   .access-brand { gap: 8px; font-size: 28px; }
-  .access-brand svg { width: 41px; height: 41px; }
+  .access-brand img { width: 112px; height: 112px; object-fit: contain; border-radius: 16px; }
+.access-brand svg { width: 41px; height: 41px; }
   .access-hero-copy { margin-top: 42px; }
   .access-hero-copy h1 { font-size: clamp(36px, 10.2vw, 48px); line-height: 1.04; }
   .access-hero-copy p { max-width: 250px; margin-top: 12px; font-size: 15px; line-height: 1.45; }

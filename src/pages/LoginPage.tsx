@@ -27,15 +27,8 @@ type Mode = "login" | "register" | "employee";
 
 function HeyPostBrand({ compact = false }: { compact?: boolean }) {
   return (
-    <div className={`access-brand ${compact ? "access-brand-compact" : ""}`} aria-label="HeyPost">
-      <svg viewBox="0 0 48 48" aria-hidden="true">
-        <ellipse cx="10.5" cy="15" rx="4.2" ry="6" transform="rotate(-28 10.5 15)" />
-        <ellipse cx="21" cy="9.5" rx="4.2" ry="6" transform="rotate(-8 21 9.5)" />
-        <ellipse cx="32" cy="10.5" rx="4.2" ry="6" transform="rotate(14 32 10.5)" />
-        <ellipse cx="40" cy="19" rx="4" ry="5.6" transform="rotate(32 40 19)" />
-        <path d="M11.5 33.5c0-7 5.5-12.5 13-12.5s13 5.5 13 12.5c0 5.2-4.1 8.1-8.4 6.8-2.1-.65-3.2-1.4-4.6-1.4s-2.5.75-4.6 1.4c-4.3 1.3-8.4-1.6-8.4-6.8Z" />
-      </svg>
-      <span>HeyPost</span>
+    <div className={"access-brand " + (compact ? "access-brand-compact" : "")} aria-label="HeyPost">
+      <img src="/brand/icon-512.png" alt="HeyPost" />
     </div>
   );
 }

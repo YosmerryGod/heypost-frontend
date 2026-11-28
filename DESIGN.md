@@ -3,12 +3,12 @@ version: alpha
 name: heypost
 description: Antarmuka kasir untuk pekerja toko yang perlu membaca menu, memeriksa pesanan, dan menyelesaikan pembayaran dengan cepat dan tenang.
 colors:
-  ground: "#f4f7f5"
+  ground: "#F7F8F7"
   surface: "#ffffff"
-  ink: "#111827"
-  muted: "#566273"
-  signal: "#16785b"
-  line: "#dfe8e2"
+  ink: "#111713"
+  muted: "#68736C"
+  signal: "#F5B900"
+  line: "#E5E9E6"
 typography:
   display:
     fontFamily: Archivo Variable
@@ -36,16 +36,16 @@ components:
 
 ## Overview
 
-heypost adalah alat kerja kasir, bukan halaman pemasaran. Arah visualnya mengambil kejelasan struk dan label inventori: angka mudah dipindai, batas informasi tegas, dan aksi selalu terlihat. Palet hijau pinus memberi identitas yang tenang dan mudah dikenali tanpa mengurangi fokus kerja.
+heypost adalah alat kerja kasir, bukan halaman pemasaran. Arah visualnya mengambil kejelasan struk dan label inventori: angka mudah dipindai, batas informasi tegas, dan aksi selalu terlihat. Identitas hitam, putih, dan kuning emas mengikuti aplikasi HeyPost; kuning dipakai sebagai aksen tindakan dan fokus tanpa mengurangi keterbacaan.
 
 ## Colors
 
-- **Ground (#f4f7f5):** bidang kerja netral yang membedakan katalog dari panel pesanan.
+- **Ground (#F7F8F7):** bidang kerja netral yang membedakan katalog dari panel pesanan.
 - **Surface (#ffffff):** formulir, panel pesanan, tabel, dan dialog.
-- **Ink (#111827):** judul, harga, total, dan angka operasional.
-- **Muted (#566273):** informasi sekunder dengan kontras yang tetap terbaca.
-- **Signal (#16785b):** aksi utama, pilihan aktif, fokus, dan status positif yang membutuhkan perhatian.
-- **Line (#dfe8e2):** pemisah struktural; tidak digunakan sebagai dekorasi.
+- **Ink (#111713):** judul, harga, total, dan angka operasional.
+- **Muted (#68736C):** informasi sekunder dengan kontras yang tetap terbaca.
+- **Signal (#F5B900):** aksen merek, tindakan utama, pilihan aktif, dan fokus. Gunakan teks gelap di atas bidang kuning untuk menjaga kontras.
+- **Line (#E5E9E6):** pemisah struktural; tidak digunakan sebagai dekorasi.
 
 ## Typography
 
@@ -73,5 +73,5 @@ Gunakan kembali navigasi, tombol, kolom pencarian, tabel, dialog, dan token di h
 
 - Do utamakan total, harga, stok, dan aksi pembayaran dalam hierarki visual.
 - Do sediakan state fokus, sentuh, kosong, muat, dan galat yang jelas.
-- Don't change: identitas hijau pinus heypost, Archivo Variable, dan Figtree Variable.
+- Don't change: identitas hitam, putih, dan kuning emas HeyPost, Archivo Variable, dan Figtree Variable.
 - Don't use: gradien dekoratif, glassmorphism tanpa kebutuhan, kartu bersarang, label mono serba kapital, atau glassmorphism dekoratif dan gradien yang tidak memiliki fungsi.
