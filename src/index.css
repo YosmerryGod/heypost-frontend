@@ -422,9 +422,7 @@ body { color: var(--ink-900); }
   background: #fff;
   border-right-color: var(--line);
 }
-.wordmark { color: var(--ink-900); }
-.wordmark-logo { width: 88px; height: 88px; object-fit: contain; border-radius: 12px; }
-.mobile-wordmark .brand-logo { width: 48px; height: 48px; object-fit: contain; border-radius: 9px; }
+.wordmark { color: var(--ink-900); min-height: 44px; align-items: center; }
 .wordmark span { color: var(--blue-600); }
 .wordmark b { color: var(--blue-600); }
 .store-switch {
@@ -979,7 +977,3 @@ body { color: var(--ink-900); }
 @media print {
   .receipt-paper-thermal { max-width: none; margin: 0; border: 0; padding: 0; }
 }
-
-/* [ADDED] HeyPost brand mark from the shared mobile app logo pack. */
-.wordmark { min-height: 88px; align-items: center; margin-bottom: 24px; }
-@media (max-width: 768px) { .mobile-wordmark { display: inline-flex; align-items: center; min-height: 48px; } .mobile-wordmark .brand-logo { width: 48px; height: 48px; } }

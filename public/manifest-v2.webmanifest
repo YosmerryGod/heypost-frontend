@@ -1,0 +1,29 @@
+{
+  "name": "heypost — Kasir Pintar",
+  "short_name": "heypost",
+  "description": "Kasir, stok, dan laporan untuk bisnis yang terus bergerak.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#090909",
+  "theme_color": "#F5B900",
+  "lang": "id-ID",
+  "icons": [
+    {
+      "src": "/brand/icon-192-v2.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/brand/icon-512-v2.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/brand/icon-maskable-512-v2.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "id": "/"
+}
